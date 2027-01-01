@@ -16,7 +16,7 @@ var libDocuserveProvider = require('../source/providers/Pict-Provider-Docuserve-
 var _MockCatalog =
 {
 	Generated: '2026-01-01T00:00:00.000Z',
-	GitHubOrg: 'stevenvelozo',
+	GitHubOrg: 'fable-retold',
 	DefaultBranch: 'master',
 	Groups:
 	[
@@ -258,7 +258,7 @@ suite
 					(fDone) =>
 					{
 						var tmpProvider = createProvider();
-						Expect(tmpProvider.resolveGitHubURLToRoute('https://github.com/stevenvelozo/nonexistent')).to.equal(null);
+						Expect(tmpProvider.resolveGitHubURLToRoute('https://github.com/fable-retold/nonexistent')).to.equal(null);
 						fDone();
 					}
 				);
@@ -280,7 +280,7 @@ suite
 					{
 						var tmpProvider = createProvider();
 						Expect(tmpProvider.resolveGitHubURLToRoute('https://npmjs.com/package/fable')).to.equal(null);
-						Expect(tmpProvider.resolveGitHubURLToRoute('https://example.com/stevenvelozo/fable')).to.equal(null);
+						Expect(tmpProvider.resolveGitHubURLToRoute('https://example.com/fable-retold/fable')).to.equal(null);
 						fDone();
 					}
 				);
@@ -293,7 +293,7 @@ suite
 						Expect(tmpProvider.resolveGitHubURLToRoute(null)).to.equal(null);
 						Expect(tmpProvider.resolveGitHubURLToRoute('')).to.equal(null);
 						Expect(tmpProvider.resolveGitHubURLToRoute('https://github.com/')).to.equal(null);
-						Expect(tmpProvider.resolveGitHubURLToRoute('https://github.com/stevenvelozo')).to.equal(null);
+						Expect(tmpProvider.resolveGitHubURLToRoute('https://github.com/fable-retold')).to.equal(null);
 						Expect(tmpProvider.resolveGitHubURLToRoute('not a url')).to.equal(null);
 						fDone();
 					}
@@ -378,12 +378,12 @@ suite
 						tmpProvider._Catalog =
 						{
 							Mode: 'module',
-							GitHubOrg: 'stevenvelozo',
+							GitHubOrg: 'fable-retold',
 							Module: { Name: 'ultravisor-file-stream', Repo: 'ultravisor-file-stream', Group: '', HasDocs: true },
 							Groups: []
 						};
-						Expect(tmpProvider.resolveGitHubRepoURL('', '')).to.equal('https://github.com/stevenvelozo/ultravisor-file-stream');
-						Expect(tmpProvider.resolveGitHubRepoURL('', 'ultravisor-file-stream')).to.equal('https://github.com/stevenvelozo/ultravisor-file-stream');
+						Expect(tmpProvider.resolveGitHubRepoURL('', '')).to.equal('https://github.com/fable-retold/ultravisor-file-stream');
+						Expect(tmpProvider.resolveGitHubRepoURL('', 'ultravisor-file-stream')).to.equal('https://github.com/fable-retold/ultravisor-file-stream');
 						fDone();
 					}
 				);
