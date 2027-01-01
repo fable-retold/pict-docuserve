@@ -28,7 +28,7 @@ mass $m$, and the speed of light $c$.
 
 ## Display Equations
 
-Wrap LaTeX in double dollar signs `$$...$$` on their own lines for centered, large-format equations.
+Wrap LaTeX in double dollar signs `$$...$$` for centered, large-format equations. Start them on a new line. The `$$` can stand on lines of their own, as in the examples below, or on the same line as the formula: `$$E = mc^2$$`.
 
 ### Gaussian Integral
 
@@ -299,6 +299,6 @@ $\overbrace{a+b+c}^{n}$
 
 - KaTeX is loaded from CDN. An internet connection is required for equation rendering.
 - If KaTeX is unavailable, the raw LaTeX source is displayed as plain text.
-- Use single `$` for inline math and double `$$` on their own lines for display math.
+- Use single `$` for inline math. Use double `$$` at the start of a new line for display math.
 - Avoid putting spaces directly after the opening `$` or before the closing `$` in inline math, as the parser uses this to distinguish math from currency.
 - KaTeX supports most common LaTeX commands. See the [KaTeX function support table](https://katex.org/docs/supported) for details.
